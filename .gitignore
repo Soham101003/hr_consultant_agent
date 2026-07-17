@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Hugging Face cache
+.cache/
+huggingface/
+hf_cache/
+
+# Model downloads
+models/
+checkpoints/
+
+# Environment variables
+.env
+
+# Logs
+*.log
+
+# Saved objects
+*.pkl
+*.joblib
+
+# Data
+*.csv
+*.xlsx
+
+# Operating system
+.DS_Store
+Thumbs.db
