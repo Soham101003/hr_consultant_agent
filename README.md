@@ -476,7 +476,14 @@ This project demonstrates:
 * Quantized LLM Deployment
 
 ---
+#Limitations
+The current implementation relies on regex-based pattern matching for detecting compliance violations, which limits its ability to understand contextual meaning, semantic variations, and implicitly unethical advice. Consequently, the system may fail to identify paraphrased violations while incorrectly flagging legitimate statements containing predefined keywords. This is reflected in the precision of 65.79% and recall of 50%.
 
+Furthermore, the evaluation was conducted on a synthetic dataset of 100 transcripts, which, although designed to test diverse scenarios, may not fully represent the complexity of real-world HR consultations.
+
+The Mistral-7B-Instruct model also exhibits limitations in consistently adhering to LangChain's ReAct output format, potentially affecting tool invocation and autonomous task completion. Additionally, hardware constraints prevented empirical evaluation of GPU memory consumption, LLM inference latency, and agent task completion rate.
+
+Future improvements include incorporating LLM-based semantic violation detection, developing a hybrid rule-based and LLM-driven architecture, improving agent output validation, and evaluating the system on a larger, independently labelled dataset of HR consultation transcripts.
 # 👨‍💻 Author
 
 **Soham Dutta**
